@@ -30,7 +30,7 @@ https://github.com/user-attachments/assets/51ea8ed7-ea70-4918-82ed-654ddf1bcef5
 
 ### Author
 
-**Nikolai Shcherbin,**
+**Nikolai Shcherbin**
 
 * URL: [https://wzm.me](https://wzm.me)
 * Telegram: [https://t.me/nik_o_las](https://t.me/nik_o_las)
