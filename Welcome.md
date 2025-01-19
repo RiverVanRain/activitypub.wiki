@@ -9,13 +9,28 @@ Some details on how live testing is currently happening.
 We created [Demo app](https://demo.wzm.me) based on [Elgg](https://elgg.org) 5.1.12 with ActivityPub plugin activated.
 
 Elgg user can enable ActivityPub tool in settings:
-- picture
+![User settings](https://github.com/user-attachments/assets/913266de-61ad-44ab-b930-8aade5a8b333)
 
 For example, this user has an account developer@wzm.me and you can try to find it and follow via your Fediverse instances.
-- picture from mastadon
+![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
-There are few issues with some insances, for example, a strong HTTP signature verification.
+(There are few issues with some insances, e.g. strong_ HTTP signature verification_).
 
-Plugin has aslo the search form Fediverse profiles and statuses via Elgg directly:
+Plugin has aslo **Search form** to find Fediverse profiles and statuses via Elgg directly:
+
+https://github.com/user-attachments/assets/51ea8ed7-ea70-4918-82ed-654ddf1bcef5
+
+[source](https://mastodon.social/@elgg@indieweb.social/113801010494602887)
 
 
+### Contacts
+
+**Nikolai Shcherbin,**
+**_Founder, CEO, Product Manager, Lead Developer at Platform for Social Apps_**
+
+URL: [https://wzm.me](https://wzm.me)
+Telegram: [https://t.me/nik_o_las](https://t.me/nik_o_las)
+X: [https://x.com/RiverVanRain](https://x.com/RiverVanRain)
+Mastodon: [https://indieweb.social/@elgg](https://indieweb.social/@elgg)
+Elgg Community: [https://elgg.org/profile/rivervanrain](https://elgg.org/profile/rivervanrain)
+GitHub: [https://github.com/rivervanrain](https://github.com/rivervanrain)
