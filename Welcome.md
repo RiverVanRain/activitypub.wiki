@@ -4,13 +4,17 @@ At the moment the plugin is still in active development.
 
 But source code will be deployed soon for testing in the production environment.
 
+
 Some details on how live testing is currently happening.
 
+
 We created [Demo app](https://demo.wzm.me) based on [Elgg](https://elgg.org) 5.1.12 with ActivityPub plugin activated.
+
 
 Elgg user can enable ActivityPub tool in settings:
 
 ![User settings](https://github.com/user-attachments/assets/913266de-61ad-44ab-b930-8aade5a8b333)
+
 
 For example, this Elgg user has Fediverse identifier **developer@demo.wzm.me** and you can try to find it and follow via Fediverse.
 
