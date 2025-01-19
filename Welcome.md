@@ -12,7 +12,7 @@ Elgg user can enable ActivityPub tool in settings:
 
 ![User settings](https://github.com/user-attachments/assets/913266de-61ad-44ab-b930-8aade5a8b333)
 
-For example, this Elgg user has Fediverse identifier **developer@wzm.me** and you can try to find it and follow via Fediverse.
+For example, this Elgg user has Fediverse identifier **developer@demo.wzm.me** and you can try to find it and follow via Fediverse.
 
 ![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
