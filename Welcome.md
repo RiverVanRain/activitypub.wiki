@@ -16,7 +16,7 @@ For example, this Elgg user has Fediverse identifier **developer@demo.wzm.me** a
 
 ![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
-(There are few issues with some insances, e.g. strong_ HTTP signature verification_).
+( There are few issues with some insances, e.g. strong _HTTP signature verification_ \ (•◡•) / ).
 
 
 ***
