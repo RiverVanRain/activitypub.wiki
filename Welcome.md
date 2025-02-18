@@ -20,7 +20,7 @@ For example, this Elgg user has Fediverse identifier **[developer@demo.wzm.me](h
 ![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
 
-## Groups
+### Groups
 
 Like users, Group admins can enable ActivityPub tool in the Group settings.
 
