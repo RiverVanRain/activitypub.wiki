@@ -22,8 +22,15 @@ For example, this Elgg user has Fediverse identifier **developer@demo.wzm.me** a
 
 ( There are few issues with some insances, e.g. strong _HTTP signature verification_ \ (•◡•) / ).
 
+## Groups
 
-***
+Like users, group admins can enable ActivityPub tool in the group settings.
+
+For example, this Elgg group has Fediverse identifier **activitypubgroup@demo.wzm.me** and you can try to find it on Fediverse.
+
+
+
+### Search on Fediverse
 
 Plugin has aslo **Search form** to find Fediverse profiles and statuses via Elgg directly:
 
