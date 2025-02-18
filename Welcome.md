@@ -5,36 +5,35 @@ At the moment the plugin is still in active development.
 But source code will be deployed soon for testing in the production environment.
 
 
+### Demo
+
 Some details on how live testing is currently happening.
 
-
 We created [Demo app](https://demo.wzm.me) based on [Elgg](https://elgg.org) 5.1.12 with ActivityPub plugin activated.
-
 
 Elgg user can enable ActivityPub tool in settings:
 
 ![User settings](https://github.com/user-attachments/assets/913266de-61ad-44ab-b930-8aade5a8b333)
 
-
-For example, this Elgg user has Fediverse identifier **developer@demo.wzm.me** and you can try to find it and follow via Fediverse.
+For example, this Elgg user has Fediverse identifier **[developer@demo.wzm.me](https://demo.wzm.me/profile/developer)** and you can try to find it and follow via Fediverse.
 
 ![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
-( There are few issues with some insances, e.g. strong _HTTP signature verification_ \ (•◡•) / ).
 
 ## Groups
 
-Like users, group admins can enable ActivityPub tool in the group settings.
+Like users, Group admins can enable ActivityPub tool in the Group settings.
 
-For example, this Elgg group has Fediverse identifier **activitypubgroup@demo.wzm.me** and you can try to find it on Fediverse.
+For example, this Elgg group has Fediverse identifier **[activitypubgroup@demo.wzm.me](https://demo.wzm.me/groups/profile/165/activitypub-group)** and you can try to find it on Fediverse.
 
 ![Group settings](https://github.com/user-attachments/assets/41184efd-119e-4e41-ad3c-8b3364b82911)
 
-To post to a group, Fediverse users must Follow (Join) to the group.
+Fediverse users must Follow (Join) the group to post to Group.
 
-A new post to a group must mention the group, e.g. `@activitypubgroup@demo.wzm.me Hello group`
+A new post to Group must mention the group, e.g. `@activitypubgroup@demo.wzm.me Hello group`
 
-Once published, the new post will appear in Elgg and the post will be boosted by group in Fediverse.
+Once published, the new post will appear in Elgg and boosted by Group in Fediverse.
+
 
 ### Search on Fediverse
 
