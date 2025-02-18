@@ -28,7 +28,13 @@ Like users, group admins can enable ActivityPub tool in the group settings.
 
 For example, this Elgg group has Fediverse identifier **activitypubgroup@demo.wzm.me** and you can try to find it on Fediverse.
 
+![Group settings](https://github.com/user-attachments/assets/41184efd-119e-4e41-ad3c-8b3364b82911)
 
+To post to a group, Fediverse users must Follow (Join) to the group.
+
+A new post to a group must mention the group, e.g. `@activitypubgroup@demo.wzm.me Hello group`
+
+Once published, the new post will appear in Elgg and the post will be boosted by group in Fediverse.
 
 ### Search on Fediverse
 
