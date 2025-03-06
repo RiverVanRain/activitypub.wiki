@@ -1,15 +1,4 @@
-### ActivityPub plugin for [Elgg](https://github.com/Elgg/Elgg)
-
-At the moment the plugin is still in active development.
-
-But source code will be deployed soon for testing in the production environment.
-
-
-### Demo
-
-Some details on how live testing is currently happening.
-
-We created [Demo app](https://demo.wzm.me) based on [Elgg](https://elgg.org) 5.1.12 with ActivityPub plugin activated.
+### User settings
 
 Elgg user can enable ActivityPub tool in settings:
 
@@ -20,7 +9,7 @@ For example, this Elgg user has Fediverse identifier **[developer@demo.wzm.me](h
 ![Mastodon](https://github.com/user-attachments/assets/c35c553c-a441-4cd4-bdfd-071530ee0bf8)
 
 
-### Groups
+### Group settings
 
 Like users, Group admins can enable ActivityPub tool in the Group settings.
 
