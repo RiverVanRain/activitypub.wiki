@@ -35,6 +35,12 @@ https://github.com/user-attachments/assets/51ea8ed7-ea70-4918-82ed-654ddf1bcef5
 Go to `/activitypub/search` page to search the Fediverse.
 
 
+### How to follow remote users from Elgg?
+
+Go to `/activitypub/search` page to search the remote users and tap on `Follow` button.
+
+Once approved (`Accept` type in Inbox), you will become a follower of this user.
+
 ### Why am I not receiving activities from remote users?
 
 Go to **Basic configs** `/admin/plugin_settings/activitypub` :
@@ -42,8 +48,7 @@ Go to **Basic configs** `/admin/plugin_settings/activitypub` :
 - Be sure *Process incoming* option is enabled in **Inbox** section
 - Change the *types* parameter to `include` in the **Server** section
 
-### How to follow remote users from Elgg?
+### Why isn't my content being sent to Fediverse?
 
-Go to `/activitypub/search` page to search the remote users and tap on `Follow` button.
-
-Once approved (`Accept` type in Inbox), you will become a follower of this user.
+- Go to **Basic configs** `/admin/plugin_settings/activitypub` and make sure *Send activities* option is enabled in **Outbox** section
+- Go to **Types** `/admin/activitypub/types` page and make sure you've enabled the necessary Elgg objects to send to Fediverse.
