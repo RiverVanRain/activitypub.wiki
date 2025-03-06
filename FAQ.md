@@ -42,13 +42,7 @@ Go to **Basic configs** `/admin/plugin_settings/activitypub` :
 - Be sure *Process incoming* option is enabled in **Inbox** section
 - Change the *types* parameter to `include` in the **Server** section
 
-### Author
+### How to follow remote users from Elgg?
 
-**Nikolai Shcherbin**
-
-* URL: [https://wzm.me](https://wzm.me)
-* Telegram: [https://t.me/nik_o_las](https://t.me/nik_o_las)
-* X: [https://x.com/RiverVanRain](https://x.com/RiverVanRain)
-* Mastodon: [https://indieweb.social/@elgg](https://indieweb.social/@elgg)
-* Elgg Community: [https://elgg.org/profile/rivervanrain](https://elgg.org/profile/rivervanrain)
-* GitHub: [https://github.com/rivervanrain](https://github.com/rivervanrain)
+Go to `/activitypub/search` page to search the remote users and tap on `Follow` button.
+Once approved (`Accept` type in Inbox)), you will become a follower of this user.
