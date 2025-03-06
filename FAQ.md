@@ -32,6 +32,15 @@ https://github.com/user-attachments/assets/51ea8ed7-ea70-4918-82ed-654ddf1bcef5
 
 [source](https://mastodon.social/@elgg@indieweb.social/113801010494602887)
 
+Go to `/activitypub/search` page to search the Fediverse.
+
+
+### Why am I not receiving activities from remote users?
+
+Go to **Basic configs** `/admin/plugin_settings/activitypub` :
+
+- Be sure *Process incoming* option is enabled in **Inbox** section
+- Change the *types* parameter to `include` in the **Server** section
 
 ### Author
 
