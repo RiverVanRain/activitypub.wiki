@@ -45,4 +45,5 @@ Go to **Basic configs** `/admin/plugin_settings/activitypub` :
 ### How to follow remote users from Elgg?
 
 Go to `/activitypub/search` page to search the remote users and tap on `Follow` button.
-Once approved (`Accept` type in Inbox)), you will become a follower of this user.
+
+Once approved (`Accept` type in Inbox), you will become a follower of this user.
